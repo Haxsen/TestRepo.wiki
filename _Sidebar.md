@@ -1,6 +1,6 @@
 * [Home](https://github.com/Haxsen/TestRepo/wiki)
 * [Tests][ts]
-  * [Test1](https://github.com/Haxsen/TestRepo/wiki/Test1)
+ * [Test1](https://github.com/Haxsen/TestRepo/wiki/Test1)
   * [Test2][t2]
 
 [t2]: https://github.com/Haxsen/TestRepo/wiki/Test2
