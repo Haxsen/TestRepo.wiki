@@ -1,5 +1,5 @@
 ''italic''
-'''bold''' 
+'''bold'''
 '''''bold & italic'''''
 [http://www.example.com]
 [http://www.example.com display text]
